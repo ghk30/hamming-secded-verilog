@@ -1,0 +1,14 @@
+# Simulation outputs (rebuilt by run.sh)
+build/
+*.vvp
+*.vcd
+*.fst
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors and macOS
+.vscode/
+.DS_Store
