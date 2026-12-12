@@ -10,8 +10,20 @@ module hamming74_enc (
     input  wire [3:0] data,
     output wire [6:0] code
 );
+wire p1,p2,p4;
+assign p1=data[0]^data[1]^data[3];
+assign p2=data[0]^data[2]^data[3];
+assign p4=data[1]^data[2]^data[3];
 
-    // TODO (Gautam, M2): parity equations p1, p2, p4 and the code assignment
+assign code[0]=p1;
+assign code[1]=p2;
+assign code[2]=data[0];
+assign code[3]=p4;
+assign code[4]=data[1];
+assign code[5]=data[2];
+assign code[6]=data[3];
+
+    
 
 endmodule
 
